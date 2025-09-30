@@ -1,0 +1,282 @@
+.Hero-container {
+    height: 100vh;
+    display: flex;
+    background: linear-gradient(#b19faf, #bf97b5, #c56fb8);
+}
+
+.Hero-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    line-height: 1.1px;
+    /* background-color: blue; */
+
+}
+
+.Hero-left h2 {
+    margin-top: 50px;
+    /* padding-top: 100px; */
+    padding-left: 150px;
+    font-size: 26px;
+    font-weight: 600;
+    color: #fff;
+    /* background-color: red; */
+}
+
+.Hand-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding-bottom: 0px;
+
+}
+
+.Hero-left p {
+    color: #261111;
+    font-size: 100px;
+    font-weight: 700;
+}
+
+.Hand-icon img {
+    width: 100px;
+    height: 70px;
+    border-radius: 50px;
+
+}
+
+.latest-collection {
+    /* background-color: #b19faf; */
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.latest-collection div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 30px;
+    gap: 5px;
+    width: 400px;
+    height: 60px;
+    border-radius: 50px;
+    background-color: rgb(239, 51, 51);
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+
+}
+
+.latest-collection img {
+    margin-left: -45px;
+    width: 80px;
+    height: 60px;
+    border-radius: 0px 50px 50px 0px;
+
+}
+
+.Hero-right {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media(max-width : 1280px) {
+    .Hero-container {
+        height: 70vh;
+    }
+
+    .Hero-left {
+        gap: 15px;
+        line-height: 1px;
+    }
+
+    .Hero-left h2 {
+        margin-top: 40px;
+        /* padding-top: 100px; */
+        padding-left: 120px;
+        font-size: 22px;
+    }
+
+    .Hand-icon {
+        gap: 15px;
+    }
+
+    .Hero-left p {
+        font-size: 80px;
+    }
+
+    .Hero-right img {
+        width: 650px;
+        height: 522px;
+    }
+
+    .latest-collection div {
+        gap: 4px;
+        width: 350px;
+        height: 35px;
+        font-size: 16px;
+
+    }
+
+    .latest-collection img {
+        margin-left: -35px;
+        width: 70px;
+        height: 35px;
+    }
+    .Hand-icon img {
+        width: 80px;
+        height: 60px;
+    }
+}
+@media(max-width : 1020px) {
+    .Hero-container {
+        height: 60vh;
+    }
+
+    .Hero-left {
+        gap: 12px;
+        line-height: 0.9px;
+    }
+
+    .Hero-left h2 {
+        margin-top: 35px;
+        /* padding-top: 100px; */
+        padding-left: 100px;
+        font-size: 20px;
+    }
+
+    .Hand-icon {
+        gap: 12px;
+    }
+
+    .Hero-left p {
+        font-size: 70px;
+    }
+
+    .Hero-right img {
+        width: 600px;
+        height: 450px;
+    }
+
+    .latest-collection div {
+        gap: 4px;
+        width: 300px;
+        height: 26px;
+        font-size: 14px;
+
+    }
+
+    .latest-collection img {
+        margin-left: -30px;
+        width: 60px;
+        height: 26px;
+    }
+    .Hand-icon img {
+        width: 70px;
+        height: 50px;
+    }
+}
+@media(max-width : 800px) {
+    .Hero-container {
+        height: 40vh;
+    }
+
+    .Hero-left {
+        gap: 8px;
+        line-height: 0.9px;
+    }
+
+    .Hero-left h2 {
+        margin-top: 25px;
+        /* padding-top: 100px; */
+        padding-left: 80px;
+        font-size: 18px;
+    }
+
+    .Hand-icon {
+        gap: 10px;
+    }
+
+    .Hero-left p {
+        font-size: 40px;
+    }
+
+    .Hero-right img {
+        width: 500px;
+        height: 300px;
+    }
+
+    .latest-collection div {
+        gap: 4px;
+        width: 200px;
+        height: 22px;
+        font-size: 10px;
+
+    }
+
+    .latest-collection img {
+        margin-left: -20px;
+        width: 50px;
+        height: 22px;
+    }
+    .Hand-icon img {
+        width: 60px;
+        height: 40px;
+    }
+}
+@media(max-width : 500px) {
+    .Hero-container {
+        height: 20vh;
+    }
+
+    .Hero-left {
+        gap: 8px;
+        line-height: 0.9px;
+    }
+
+    .Hero-left h2 {
+        margin-top: 15px;
+        /* padding-top: 100px; */
+        padding-left: 60px;
+        font-size: 12px;
+    }
+
+    .Hand-icon {
+        gap: 10px;
+    }
+
+    .Hero-left p {
+        font-size: 16px;
+    }
+
+    .Hero-right img {
+        width: 280px;
+        height: 150px;
+    }
+
+    .latest-collection div {
+        gap: 4px;
+        width: 100px;
+        height: 16px;
+        font-size: 8px;
+
+    }
+
+    .latest-collection img {
+        margin-left: -10px;
+        width: 20px;
+        height: 14px;
+    }
+    .Hand-icon img {
+        width: 30px;
+        height: 20px;
+    }
+}
